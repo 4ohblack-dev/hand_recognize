@@ -8,6 +8,7 @@ import numpy as np
 from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 from hand_demo import download, mp_image
+from original_gesture import OriginalGesture
 
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://storage.googleapis.com/mediapipe-models/'
@@ -37,7 +38,7 @@ def create_task(name):
     return getattr(vision, class_name).create_from_options(getattr(vision, class_name + 'Options')(**kwargs))
 
 
-def annotate(frame, result, name):
+def annotate(frame, result, name, gesture=None):
     height, width = frame.shape[:2]
     if name in ('pose', 'gesture'):
         landmarks = result.pose_landmarks if name == 'pose' else result.hand_landmarks
@@ -50,10 +51,23 @@ def annotate(frame, result, name):
             for point in points:
                 cv2.circle(frame, point, 3, (0, 80, 255), -1)
         if name == 'gesture':
-            for i, categories in enumerate(result.gestures):
-                if categories:
-                    cv2.putText(frame, f'{categories[0].category_name}: {categories[0].score:.2f}',
-                                (10, 65 + i * 30), 0, 0.7, (0, 220, 0), 2)
+            for i, hand in enumerate(result.hand_landmarks):
+                categories = result.gestures[i] if i < len(result.gestures) else []
+                if gesture is not None and gesture.pick(hand)==1:
+                    label = 'Pick'
+                elif gesture is not None and gesture.pick(hand)==2:
+                    label = 'finger Circle'
+                elif gesture is not None and gesture.threeFinger(hand):
+                    label = 'ThreeFinger'
+                elif gesture is not None and gesture.fourFinger(hand):
+                    label = 'FourFinger'
+                elif gesture is not None and gesture.ffkk(hand):
+                    label = 'Fxxk'
+                elif categories:
+                    label = f'{categories[0].category_name}: {categories[0].score:.2f}'
+                else:
+                    continue
+                cv2.putText(frame, label, (10, 65 + i * 30), 0, 0.7, (0, 220, 0), 2)
     elif name in ('face_detector', 'object'):
         for detection in result.detections:
             b = detection.bounding_box
@@ -82,11 +96,12 @@ def main():
     parser.add_argument('--smoke', action='store_true', help='Run a synthetic frame without opening the camera')
     args = parser.parse_args()
     method = {'gesture':'recognize_for_video', 'classifier':'classify_for_video', 'segmenter':'segment_for_video'}.get(args.task, 'detect_for_video')
+    gesture = OriginalGesture()
     with create_task(args.task) as detector:
         if args.smoke:
             frame = np.zeros((480,640,3), dtype=np.uint8)
             result = getattr(detector, method)(mp_image(frame), 0)
-            annotate(frame, result, args.task)
+            annotate(frame, result, args.task, gesture)
             print('OK: model loaded, inference and rendering completed (synthetic image).')
             return
         cap = cv2.VideoCapture(args.camera)
@@ -101,8 +116,7 @@ def main():
                 frame = cv2.flip(frame, 1)
                 last_ms = max(last_ms+1, time.monotonic_ns()//1_000_000)
                 result = getattr(detector, method)(mp_image(frame), last_ms)
-                #ここに追加していく
-                annotate(frame, result, args.task)
+                annotate(frame, result, args.task, gesture)
                 cv2.putText(frame, args.task+' | Q / Esc: quit', (10,30), 0, 0.65, (255,255,255), 2)
                 cv2.imshow('MediaPipe tasks', frame)
                 if cv2.waitKey(1) & 0xFF in (ord('q'),27):
