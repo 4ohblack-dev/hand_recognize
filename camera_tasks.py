@@ -36,6 +36,7 @@ def create_task(name):
         kwargs.update(output_category_mask=True, output_confidence_masks=False)
     return getattr(vision, class_name).create_from_options(getattr(vision, class_name + 'Options')(**kwargs))
 
+
 def annotate(frame, result, name):
     height, width = frame.shape[:2]
     if name in ('pose', 'gesture'):
