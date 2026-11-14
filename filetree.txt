@@ -1,0 +1,14 @@
+mediapipe/                      ← MediaPipeのリポジトリ
+├─ mediapipe/                   ← 主なソースコード
+│  ├─ tasks/                    ← 手・顔・姿勢などの認識API
+│  │  ├─ python/                ← Python向けAPI
+│  │  └─ cc/                    ← C++側の実装
+│  ├─ model_maker/              ← 独自モデルを学習する仕組み
+│  ├─ framework/                ← データを流して処理をつなぐ基盤
+│  ├─ calculators/              ← 画像変換などの処理部品
+│  ├─ graphs/                   ← 処理部品の接続構成
+│  ├─ modules/                  ← 手の追跡などのまとまった処理
+│  ├─ examples/                 ← 各環境向けの使用例
+│  └─ gpu/                      ← GPU処理の基盤
+├─ third_party/                 ← 外部ライブラリ関連の設定
+└─ README.md
