@@ -1,0 +1,160 @@
+{
+  "repository": "google-ai-edge/mediapipe-samples",
+  "commit": "46d60d66baf21ae91977c488ea0875f0e13c4d2b",
+  "samples": [
+    {
+      "id": "audio_classifier",
+      "path": "official_samples/examples/audio_classifier/python/audio_classification.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/audio_classifier/python/audio_classification.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/audio_classifier/python/audio_classification.ipynb",
+      "sha": "07368a465dab47862eddc15120bc735d9a9fcfd4"
+    },
+    {
+      "id": "audio_transcriber",
+      "path": "official_samples/examples/audio_transcriber/python/audio_transcriber.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/audio_transcriber/python/audio_transcriber.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/audio_transcriber/python/audio_transcriber.ipynb",
+      "sha": "1d9bce79e39c2acc1b65a8c9bf27620c27deba70"
+    },
+    {
+      "id": "decision_maker",
+      "path": "official_samples/examples/decision_maker/python/decision_maker.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/decision_maker/python/decision_maker.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/decision_maker/python/decision_maker.ipynb",
+      "sha": "0d7df9c8b0693bb71a0d5d68be139a0bd0bcfe23"
+    },
+    {
+      "id": "face_detector",
+      "path": "official_samples/examples/face_detector/python/face_detector.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/face_detector/python/face_detector.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/face_detector/python/face_detector.ipynb",
+      "sha": "e40fb1a9dc73434dcd37149c0493edcdef40d9cd"
+    },
+    {
+      "id": "face_landmarker",
+      "path": "official_samples/examples/face_landmarker/python/[MediaPipe_Python_Tasks]_Face_Landmarker.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/face_landmarker/python/[MediaPipe_Python_Tasks]_Face_Landmarker.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/face_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Face_Landmarker.ipynb",
+      "sha": "9cda5fd57a960bd2daadf72fee5b382f0436b2dd"
+    },
+    {
+      "id": "gesture_recognizer",
+      "path": "official_samples/examples/gesture_recognizer/python/gesture_recognizer.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/gesture_recognizer/python/gesture_recognizer.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/gesture_recognizer/python/gesture_recognizer.ipynb",
+      "sha": "8ae6ad7d690c3c2f4839767503d24b6b44f22992"
+    },
+    {
+      "id": "hand_landmarker",
+      "path": "official_samples/examples/hand_landmarker/python/hand_landmarker.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/hand_landmarker/python/hand_landmarker.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/hand_landmarker/python/hand_landmarker.ipynb",
+      "sha": "8c6bf32a800cab8dbc22c8cc353196c7d98ac3d8"
+    },
+    {
+      "id": "holistic_landmarker",
+      "path": "official_samples/examples/holistic_landmarker/python/[MediaPipe_Python_Tasks]_Holistic_Landmarker.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/holistic_landmarker/python/[MediaPipe_Python_Tasks]_Holistic_Landmarker.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/holistic_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Holistic_Landmarker.ipynb",
+      "sha": "4f1c98ee722dd60a64debce763749e609d746331"
+    },
+    {
+      "id": "image_classification",
+      "path": "official_samples/examples/image_classification/python/image_classifier.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/image_classification/python/image_classifier.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/image_classification/python/image_classifier.ipynb",
+      "sha": "b8682552328a47e9b1a25cde0066cbc6dea35278"
+    },
+    {
+      "id": "image_embedder",
+      "path": "official_samples/examples/image_embedder/python/image_embedder.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/image_embedder/python/image_embedder.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/image_embedder/python/image_embedder.ipynb",
+      "sha": "5fb51ba75757566bcada845c5b0093b4a8badb7a"
+    },
+    {
+      "id": "image_segmentation",
+      "path": "official_samples/examples/image_segmentation/python/image_segmentation.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/image_segmentation/python/image_segmentation.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/image_segmentation/python/image_segmentation.ipynb",
+      "sha": "2554ee4436f58a34b2332d2fba50119a20316e91"
+    },
+    {
+      "id": "interactive_segmentation",
+      "path": "official_samples/examples/interactive_segmentation/python/interactive_segmenter.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/interactive_segmentation/python/interactive_segmenter.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/interactive_segmentation/python/interactive_segmenter.ipynb",
+      "sha": "2beb7f9a1eacdbf6b3aa7c63f32bfcb509275e8c"
+    },
+    {
+      "id": "language_detector",
+      "path": "official_samples/examples/language_detector/python/[MediaPipe_Python_Tasks]_Language_Detector.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/language_detector/python/[MediaPipe_Python_Tasks]_Language_Detector.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/language_detector/python/%5BMediaPipe_Python_Tasks%5D_Language_Detector.ipynb",
+      "sha": "be14d915d551e7809dd2cbc993ce8fa8594e5293"
+    },
+    {
+      "id": "object_detection",
+      "path": "official_samples/examples/object_detection/python/object_detector.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/object_detection/python/object_detector.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/object_detection/python/object_detector.ipynb",
+      "sha": "2b1f61dcf23dfb204f90a6e9f1469f2ecf15e37a"
+    },
+    {
+      "id": "pose_landmarker",
+      "path": "official_samples/examples/pose_landmarker/python/[MediaPipe_Python_Tasks]_Pose_Landmarker.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/pose_landmarker/python/[MediaPipe_Python_Tasks]_Pose_Landmarker.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/pose_landmarker/python/%5BMediaPipe_Python_Tasks%5D_Pose_Landmarker.ipynb",
+      "sha": "3bf8c6b7084f04416005b49a2bdea3e56ab2b108"
+    },
+    {
+      "id": "semantic_retriever",
+      "path": "official_samples/examples/semantic_retriever/python/semantic_retriever.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/semantic_retriever/python/semantic_retriever.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/semantic_retriever/python/semantic_retriever.ipynb",
+      "sha": "f5030d149b6eb42c9ec0c4b72db1167859df782d"
+    },
+    {
+      "id": "text_classification",
+      "path": "official_samples/examples/text_classification/python/text_classifier.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_classification/python/text_classifier.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_classification/python/text_classifier.ipynb",
+      "sha": "345e9bffa9213995fb8dfe1aa197e680af550c4b"
+    },
+    {
+      "id": "text_embedder",
+      "path": "official_samples/examples/text_embedder/python/text_embedder.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_embedder/python/text_embedder.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_embedder/python/text_embedder.ipynb",
+      "sha": "abf3357c83d76bb406a564a991adf776b1921a3e"
+    },
+    {
+      "id": "text_proofreader",
+      "path": "official_samples/examples/text_proofreader/python/text_proofreader.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_proofreader/python/text_proofreader.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_proofreader/python/text_proofreader.ipynb",
+      "sha": "3bc2de7af023442f56dd01c26e7aa93b780e459f"
+    },
+    {
+      "id": "text_summarizer",
+      "path": "official_samples/examples/text_summarizer/python/text_summarizer.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_summarizer/python/text_summarizer.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_summarizer/python/text_summarizer.ipynb",
+      "sha": "0275094080c15bafdd57258798845d494a589aae"
+    },
+    {
+      "id": "text_to_speech",
+      "path": "official_samples/examples/text_to_speech/python/text_to_speech.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_to_speech/python/text_to_speech.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/text_to_speech/python/text_to_speech.ipynb",
+      "sha": "562291e6882e02ec78851b1702cee4a17ebd328e"
+    },
+    {
+      "id": "universal_embedder",
+      "path": "official_samples/examples/universal_embedder/python/universal_embedder.ipynb",
+      "source": "https://github.com/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/universal_embedder/python/universal_embedder.ipynb",
+      "colab": "https://colab.research.google.com/github/google-ai-edge/mediapipe-samples/blob/46d60d66baf21ae91977c488ea0875f0e13c4d2b/examples/universal_embedder/python/universal_embedder.ipynb",
+      "sha": "02ad5201ce6131489a7baee688dbed1acd048c1c"
+    }
+  ]
+}
